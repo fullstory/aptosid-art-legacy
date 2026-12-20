@@ -1,0 +1,64 @@
+[Plymouth Theme]
+Name=aptosid Ψαμάθη
+Description=Fred in the dunes at dawn, with an amber spinner.
+ModuleName=two-step
+
+[two-step]
+Font=Noto Sans 14
+TitleFont=Noto Sans 30
+ImageDir=/usr/share/plymouth/themes/aptosid-psamathe
+DialogHorizontalAlignment=.5
+DialogVerticalAlignment=.45
+TitleHorizontalAlignment=.5
+TitleVerticalAlignment=.382
+HorizontalAlignment=.5
+VerticalAlignment=.574
+WatermarkHorizontalAlignment=.5
+WatermarkVerticalAlignment=1.0
+Transition=none
+TransitionDuration=0.0
+BackgroundStartColor=0x2b1630
+BackgroundEndColor=0xc8553d
+ProgressBarBackgroundColor=0x3a2850
+ProgressBarForegroundColor=0xf2b766
+MessageBelowAnimation=true
+
+[boot-up]
+UseEndAnimation=false
+UseFirmwareBackground=false
+
+[shutdown]
+UseEndAnimation=false
+UseFirmwareBackground=false
+
+[reboot]
+UseEndAnimation=false
+UseFirmwareBackground=false
+
+[updates]
+SuppressMessages=true
+ProgressBarShowPercentComplete=true
+UseProgressBar=true
+Title=Installing Updates...
+SubTitle=Do not turn off your computer
+
+[system-upgrade]
+SuppressMessages=true
+ProgressBarShowPercentComplete=true
+UseProgressBar=true
+Title=Upgrading System...
+SubTitle=Do not turn off your computer
+
+[firmware-upgrade]
+SuppressMessages=true
+ProgressBarShowPercentComplete=true
+UseProgressBar=true
+Title=Upgrading Firmware...
+SubTitle=Do not turn off your computer
+
+[system-reset]
+SuppressMessages=true
+ProgressBarShowPercentComplete=true
+UseProgressBar=true
+Title=Resetting System...
+SubTitle=Do not turn off your computer

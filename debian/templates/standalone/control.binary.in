@@ -1,0 +1,85 @@
+Package: aptosid-art-grub-@CODENAME_SAFE@
+Architecture: all
+Provides: aptosid-art-grub-theme
+Depends: ${misc:Depends}
+Description: GRUB theme for the aptosid @VERSION@ release
+ release specific grub theme.
+ .
+ GRUB artwork for: aptosid @VERSION@ (@CODENAME@)
+ .
+ Dawn is aptosid-@CODENAME_SAFE@, dusk is aptosid-@CODENAME_SAFE@-dusk.
+ .
+ This package needs to be enabled manually by setting GRUB_THEME.
+
+Package: aptosid-art-kde-@CODENAME_SAFE@
+Architecture: all
+Provides: aptosid-art-kde-theme
+Depends: ${misc:Depends},
+ aptosid-art-ksplash-@CODENAME_SAFE@,
+ aptosid-art-sddm-@CODENAME_SAFE@
+Recommends: aptosid-art-wallpaper-@CODENAME_SAFE@
+Description: KDE theme for the aptosid @VERSION@ release
+ release specific metapackage depending on the Plasma splash screen and sddm
+ theme, to be used with KDE Plasma.
+ .
+ KDE artwork metapackage for: aptosid @VERSION@ (@CODENAME@)
+
+Package: aptosid-art-ksplash-@CODENAME_SAFE@
+Architecture: all
+Depends: ${misc:Depends}
+Recommends: plasma-workspace
+Description: Plasma splash screen for the aptosid @VERSION@ release
+ release specific Plasma splash screen.
+ .
+ Plasma splash artwork for: aptosid @VERSION@ (@CODENAME@)
+ .
+ Dawn is aptosid-@CODENAME_SAFE@, dusk is aptosid-@CODENAME_SAFE@-dusk.
+ .
+ This package does not override existing theme configurations and needs to be
+ selected manually.
+
+Package: aptosid-art-plymouth-@CODENAME_SAFE@
+Architecture: all
+Provides: aptosid-art-plymouth-theme
+Depends: plymouth-themes, ${misc:Depends}
+Recommends: fonts-noto-core
+Description: Plymouth theme for the aptosid @VERSION@ release
+ release specific boot splash and passphrase prompt.
+ .
+ Plymouth artwork for: aptosid @VERSION@ (@CODENAME@)
+ .
+ Dawn is aptosid-@CODENAME_SAFE@, dusk is aptosid-@CODENAME_SAFE@-dusk.
+ .
+ This package needs to be enabled manually with plymouth-set-default-theme.
+
+Package: aptosid-art-sddm-@CODENAME_SAFE@
+Architecture: all
+Depends: ${misc:Depends}
+Recommends: sddm
+Provides: sddm-theme,
+ sddm-theme-aptosid
+Description: sddm theme for the aptosid @VERSION@ release
+ release specific artwork theme for the sddm display manager.
+ .
+ sddm artwork for: aptosid @VERSION@ (@CODENAME@)
+ .
+ Dawn is aptosid-@CODENAME_SAFE@, dusk is aptosid-@CODENAME_SAFE@-dusk.
+ .
+ This package does not override existing theme configurations and needs to be
+ selected manually.
+
+Package: aptosid-art-wallpaper-@CODENAME_SAFE@
+Architecture: all
+Provides: aptosid-art-wallpaper-theme
+Depends: ${misc:Depends}
+Description: aptosid wallpaper for the @VERSION@ release
+ release specific wallpapers at dawn and dusk, compatible with the K Desktop
+ Environment, Xfce, LXDE and GNOME.
+ .
+ Wallpapers for: aptosid @VERSION@ (@CODENAME@)
+ .
+ Dawn is aptosid-@CODENAME_SAFE@, dusk is aptosid-@CODENAME_SAFE@-dusk.
+ .
+ This package does not override existing theme configurations and needs to be
+ selected manually.
+

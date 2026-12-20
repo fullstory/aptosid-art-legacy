@@ -194,6 +194,23 @@ Copyright: 2007-2009, Bernard Gray <bernard.gray@gmail.com>
            2024, Stefan Lippers-Hollmann <s.l-h@gmx.de>
 License: GPL-2.0+
 
+Files: psamathe/*
+Copyright: 2007-2010, Bernard Gray <bernard.gray@gmail.com>
+           2007-2024, Stefan Lippers-Hollmann <s.l-h@gmx.de>
+           2026, Kel Modderman <kelvmod@gmail.com>
+License: GPL-2.0+
+
+Files: psamathe/dm-sddm/Main.qml
+Copyright: 2013, Abdurrahman AVCI <abdurrahmanavci@gmail.com>
+           2016-2024, Stefan Lippers-Hollmann <s.l-h@gmx.de>
+           2026, Kel Modderman <kelvmod@gmail.com>
+License: SDDM-Main.qml
+
+Files: psamathe/splash-kde/Splash.qml
+Copyright: 2014, Marco Martin <mart@kde.org>
+           2026, Kel Modderman <kelvmod@gmail.com>
+License: GPL-2.0+
+
 Files: thanatos/*
 Copyright: 2007-2010, Bernard Gray <bernard.gray@gmail.com>
            2007-2024, Stefan Lippers-Hollmann <s.l-h@gmx.de>

@@ -1,0 +1,21 @@
+{
+    "KPackageStructure": "Plasma/LookAndFeel",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "bernard.gray@gmail.com",
+                "Name": "Bernard Gray"
+            },
+            {
+                "Email": "kelvmod@gmail.com",
+                "Name": "Kel Modderman"
+            }
+        ],
+        "Description": "aptosid @CODENAME@ splash screen",
+        "Id": "@THEME@",
+        "License": "GPL-2.0+",
+        "Name": "aptosid @CODENAME@",
+        "Website": "https://github.com/fullstory/aptosid-art-legacy"
+    },
+    "X-Plasma-APIVersion": "2"
+}

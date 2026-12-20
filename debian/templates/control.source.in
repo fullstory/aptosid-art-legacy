@@ -7,11 +7,14 @@ Rules-Requires-Root: no
 Build-Depends: debhelper-compat (= 13),
  grub-common,
  imagemagick,
- inkscape,
+ inkscape (>= 1.3),
  perl,
  perlmagick,
  libxml-parser-perl,
- fonts-dustin
+ fonts-dustin,
+ fonts-dejavu-core,
+ fonts-dejavu-mono,
+ fonts-noto-core
 Standards-Version: 3.9.8
 Vcs-Git: https://github.com/fullstory/aptosid-art-legacy.git
 Vcs-Browser: https://github.com/fullstory/aptosid-art-legacy

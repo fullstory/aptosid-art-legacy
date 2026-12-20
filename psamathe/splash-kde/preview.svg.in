@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1920" height="1080" viewBox="0 0 1920 1080">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="@SKY0@"/><stop offset="0.45" stop-color="@SKY1@"/><stop offset="0.72" stop-color="@SKY2@"/><stop offset="@END@" stop-color="@SKY3@"/></linearGradient></defs>
+<rect width="1920" height="1080" fill="url(#bg)"/>
+<image x="-960" y="640" width="3840" height="440" xlink:href="@IMAGES@/watermark.png"/>
+<image x="800" y="268" width="320" height="320" xlink:href="@IMAGES@/fred.png"/>
+<image x="928" y="588" width="64" height="64" xlink:href="@IMAGES@/spinner.png"/>
+<image x="1660" y="976" width="240" height="84" xlink:href="@IMAGES@/aptosid.png"/>
+</svg>

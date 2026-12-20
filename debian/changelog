@@ -1,8 +1,13 @@
-aptosid-art-legacy (2015.01.18) UNRELEASED; urgency=medium
+aptosid-art-legacy (20261221.1) UNRELEASED; urgency=medium
 
+  [ Stefan Lippers-Hollmann ]
   * NOT RELEASED YET
 
- -- Stefan Lippers-Hollmann <s.l-h@gmx.de>  Thu, 19 Dec 2024 04:17:53 +0100
+  [ Kel Modderman ]
+  * New Ψαμάθη (psamathe) theme: wallpaper, GRUB, Plymouth, sddm and a
+    Plasma splash screen, each at dawn (the default) and at dusk (-dusk).
+
+ -- Kel Modderman <kelvmod@gmail.com>  Mon, 21 Dec 2026 08:18:52 +1000
 
 aptosid-art-legacy (2015.01.17) unstable; urgency=medium
 

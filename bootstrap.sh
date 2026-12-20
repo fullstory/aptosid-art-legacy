@@ -39,6 +39,11 @@ RELEASES="
 # not yet released
 #	nemesis:Νέμεσις:2013-02:
 
+# releases with their own Makefiles; packaging from debian/templates/standalone/
+STANDALONE="
+	psamathe:Ψαμάθη:2027-01:
+"
+
 # clean up obsolete stuff
 rm -f	./debian/*.install \
 	./debian/*.links \
@@ -46,7 +51,7 @@ rm -f	./debian/*.install \
 	./debian/*.postrm
 
 # write toplevel Makefile
-for i in $RELEASES; do
+for i in $RELEASES $STANDALONE; do
 	ALL_CODENAME_SAFE="${ALL_CODENAME_SAFE} $(echo ${i} | cut -d\: -f1)"
 done
 sed	-e "s/\@ALL_CODENAME_SAFE\@/${ALL_CODENAME_SAFE}/g" \
@@ -123,6 +128,23 @@ for i in $RELEASES; do
 	sed s/\@CODENAME_SAFE\@/$(echo ${i} | cut -d\: -f1)/g \
 		./debian/templates/aptosid-art-wallpaper-CODENAME_SAFE.links.in \
 			>./debian/aptosid-art-wallpaper-$(echo ${i} | cut -d\: -f1).links
+done
+
+for i in $STANDALONE; do
+	sed	-e s/\@CODENAME_SAFE\@/$(echo ${i} | cut -d\: -f1)/g \
+		-e s/\@CODENAME\@/$(echo ${i} | cut -d\: -f2)/g \
+		-e s/\@VERSION\@/$(echo ${i} | cut -d\: -f3)/g \
+			./debian/templates/standalone/control.binary.in >>./debian/control
+
+	for j in ./debian/templates/standalone/aptosid-art-*-CODENAME_SAFE.*.in; do
+		k="./debian/$(basename ${j} .in | sed s/CODENAME_SAFE/$(echo ${i} | cut -d\: -f1)/)"
+		sed s/\@CODENAME_SAFE\@/$(echo ${i} | cut -d\: -f1)/g ${j} >${k}
+		case ${k} in
+			*.postinst|*.prerm)
+				chmod +x ${k}
+				;;
+		esac
+	done
 done
 
 # drop trailing new line from end of debian/control
