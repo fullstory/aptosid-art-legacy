@@ -11,6 +11,8 @@ aptosid-art-legacy (20261222.1) UNRELEASED; urgency=medium
   * The Plasma splash raises the sun, the moon at dusk, from where the
     login screen has it to where the desktop has it, and no longer shows
     the big Fred.
+  * The Plasma splash's sun also rises on a screen that misses the
+    splash's second stage.
 
  -- Kel Modderman <kelvmod@gmail.com>  Tue, 22 Dec 2026 06:04:12 +1000
 

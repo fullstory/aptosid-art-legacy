@@ -15,9 +15,11 @@ Image {
     readonly property real s: height / 1080
 
     onStageChanged: {
+        if (stage >= 2) {
+            sunrise.running = true;
+        }
         if (stage == 2) {
             introAnimation.running = true;
-            sunrise.running = true;
         } else if (stage == 5) {
             introAnimation.target = spinner;
             introAnimation.from = 1;
