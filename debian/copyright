@@ -206,7 +206,7 @@ Copyright: 2013, Abdurrahman AVCI <abdurrahmanavci@gmail.com>
            2026, Kel Modderman <kelvmod@gmail.com>
 License: SDDM-Main.qml
 
-Files: psamathe/splash-kde/Splash.qml
+Files: psamathe/splash-kde/Splash.qml.in
 Copyright: 2014, Marco Martin <mart@kde.org>
            2026, Kel Modderman <kelvmod@gmail.com>
 License: GPL-2.0+

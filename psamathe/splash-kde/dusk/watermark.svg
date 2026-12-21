@@ -13,8 +13,6 @@
 <radialGradient id="disc"><stop offset="0" stop-color="#fdf4e0"/><stop offset="0.85" stop-color="#f3dfb6"/><stop offset="1" stop-color="#e9cd98"/></radialGradient>
 </defs>
 <g transform="translate(0 0)">
-<ellipse cx="2340" cy="760" rx="420" ry="260" fill="url(#halo)"/>
-<circle cx="2340" cy="742" r="64" fill="url(#disc)"/>
 <g transform="translate(960 0) scale(1.0000 1)">
 <path d="M-960 760 C -700 760, -320 840, 0 770 C 320 700, 560 700, 860 750 S 1460 820, 1920 740 S 2600 700, 2880 750 L2880 1080 L-960 1080Z" fill="#1a1230"/>
 <path d="M-960 760 C -700 760, -320 840, 0 770 C 320 700, 560 700, 860 750 S 1460 820, 1920 740 S 2600 700, 2880 750" fill="none" stroke="#f6e2b8" stroke-opacity="0.12" stroke-width="2" vector-effect="non-scaling-stroke"/>

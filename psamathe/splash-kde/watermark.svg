@@ -14,8 +14,6 @@
 <radialGradient id="disc"><stop offset="0" stop-color="#fff8e8"/><stop offset="0.8" stop-color="#ffe2a8"/><stop offset="1" stop-color="#ffd08a" stop-opacity="0.9"/></radialGradient>
 </defs>
 <g transform="translate(0 0)">
-<ellipse cx="2340" cy="795" rx="600" ry="200" fill="url(#halo)"/>
-<ellipse cx="2340" cy="808" rx="150" ry="92" fill="url(#disc)"/>
 <g transform="translate(960 0) scale(1.0000 1)">
 <path d="M-960 760 C -700 760, -320 840, 0 770 C 320 700, 560 700, 860 750 S 1460 820, 1920 740 S 2600 700, 2880 750 L2880 1080 L-960 1080Z" fill="#8f3f3e"/>
 <path d="M-960 845 C -680 840, -280 910, 0 850 C 280 790, 620 780, 940 835 S 1540 900, 1920 830 S 2600 800, 2880 840 L2880 1080 L-960 1080Z" fill="#a9503f"/>

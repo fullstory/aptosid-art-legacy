@@ -8,6 +8,9 @@ aptosid-art-legacy (20261222.1) UNRELEASED; urgency=medium
     its glow, Plymouth its top, the login and lock screens half of it,
     and the Plasma splash and desktop show it as the wallpaper has it.
     Plymouth and the Plasma splash also get the wallpaper's sky.
+  * The Plasma splash raises the sun, the moon at dusk, from where the
+    login screen has it to where the desktop has it, and no longer shows
+    the big Fred.
 
  -- Kel Modderman <kelvmod@gmail.com>  Tue, 22 Dec 2026 06:04:12 +1000
 

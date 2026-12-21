@@ -17,12 +17,24 @@ Image {
     onStageChanged: {
         if (stage == 2) {
             introAnimation.running = true;
+            sunrise.running = true;
         } else if (stage == 5) {
             introAnimation.target = spinner;
             introAnimation.from = 1;
             introAnimation.to = 0;
             introAnimation.running = true;
         }
+    }
+
+    // from the login screen's height to the desktop's
+    Image {
+        id: sun
+        property real rise: @RISE@
+        anchors.horizontalCenter: parent.horizontalCenter
+        y: parent.height - height + rise * root.s
+        width: 3840 * root.s
+        height: 600 * root.s
+        source: "images/sun.png"
     }
 
     Image {
@@ -55,14 +67,6 @@ Image {
         }
 
         Image {
-            width: 320 * root.s
-            height: width
-            anchors.horizontalCenter: parent.horizontalCenter
-            anchors.bottom: spinner.top
-            source: "images/fred.png"
-        }
-
-        Image {
             width: 240 * root.s
             height: 84 * root.s
             anchors.right: parent.right
@@ -70,6 +74,15 @@ Image {
             anchors.margins: 20 * root.s
             source: "images/aptosid.png"
         }
+    }
+
+    NumberAnimation {
+        id: sunrise
+        target: sun
+        property: "rise"
+        to: 0
+        duration: Kirigami.Units.longDuration > 1 ? 1500 : 0
+        easing.type: Easing.OutCubic
     }
 
     OpacityAnimator {
