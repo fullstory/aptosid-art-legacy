@@ -7,14 +7,9 @@
 import QtQuick
 import org.kde.kirigami as Kirigami
 
-Rectangle {
+Image {
     id: root
-    gradient: Gradient {
-        GradientStop { position: 0.0; color: "@SKY0@" }
-        GradientStop { position: 0.45; color: "@SKY1@" }
-        GradientStop { position: 0.72; color: "@SKY2@" }
-        GradientStop { position: @END@; color: "@SKY3@" }
-    }
+    source: "images/background.png"
 
     property int stage
     readonly property real s: height / 1080
@@ -34,7 +29,7 @@ Rectangle {
         anchors.bottom: parent.bottom
         anchors.horizontalCenter: parent.horizontalCenter
         width: 3840 * root.s
-        height: 440 * root.s
+        height: 600 * root.s
         source: "images/watermark.png"
     }
 

@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="3840" height="440" viewBox="0 640 3840 440">
+<svg xmlns="http://www.w3.org/2000/svg" width="3840" height="600" viewBox="0 480 3840 600">
 <defs>
 <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b0818"/><stop offset="0.6" stop-color="#1d1233"/><stop offset="0.85" stop-color="#3b1e3f"/></linearGradient>
 <linearGradient id="front" x1="0" y1="0" x2="1" y2="0"><stop offset="0.0" stop-color="#2a1b3a"/><stop offset="1.0" stop-color="#3f2a4f"/></linearGradient>
@@ -13,6 +13,8 @@
 <radialGradient id="disc"><stop offset="0" stop-color="#fdf4e0"/><stop offset="0.85" stop-color="#f3dfb6"/><stop offset="1" stop-color="#e9cd98"/></radialGradient>
 </defs>
 <g transform="translate(0 0)">
+<ellipse cx="2340" cy="862" rx="420" ry="260" fill="url(#halo)"/>
+<circle cx="2340" cy="844" r="64" fill="url(#disc)"/>
 <g transform="translate(960 0) scale(1.0000 1)">
 <path d="M-960 760 C -700 760, -320 840, 0 770 C 320 700, 560 700, 860 750 S 1460 820, 1920 740 S 2600 700, 2880 750 L2880 1080 L-960 1080Z" fill="#1a1230"/>
 <path d="M-960 760 C -700 760, -320 840, 0 770 C 320 700, 560 700, 860 750 S 1460 820, 1920 740 S 2600 700, 2880 750" fill="none" stroke="#f6e2b8" stroke-opacity="0.12" stroke-width="2" vector-effect="non-scaling-stroke"/>

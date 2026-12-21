@@ -19,6 +19,7 @@ Transition=none
 TransitionDuration=0.0
 BackgroundStartColor=0x2b1630
 BackgroundEndColor=0xc8553d
+ScaleBackgroundImage=true
 ProgressBarBackgroundColor=0x3a2850
 ProgressBarForegroundColor=0xf2b766
 MessageBelowAnimation=true

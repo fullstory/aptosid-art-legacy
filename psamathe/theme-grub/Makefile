@@ -16,9 +16,10 @@ all: background fonts menu select progress scrollbar icons theme dusk
 dir:
 	mkdir -p $(THEME)
 
+# the wallpaper before sunrise: the sun's glow is over the dunes, the sun not yet
 background: dir
 	$(INKSCAPE) --export-width=1920 --export-height=1080 --export-filename=$(THEME)/background.png \
-		../wallpaper/$(THEME)-16x9.svg
+		background.svg
 
 fonts: dir
 	grub-mkfont -s 24 -o $(THEME)/noto_sans_regular_24.pf2 $(NOTO)/NotoSans-Regular.ttf
@@ -101,7 +102,7 @@ dusk: background fonts menu select progress scrollbar icons theme
 	$(RM) -r $(DUSK_THEME)
 	cp -r $(THEME) $(DUSK_THEME)
 	$(INKSCAPE) --export-width=1920 --export-height=1080 --export-filename=$(DUSK_THEME)/background.png \
-		../wallpaper/$(THEME)-16x9-dark.svg
+		background-dusk.svg
 
 clean:
 	$(RM) -r $(THEME)/ $(DUSK_THEME)/ build/

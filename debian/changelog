@@ -1,8 +1,15 @@
-aptosid-art-legacy (20261221.2) UNRELEASED; urgency=medium
+aptosid-art-legacy (20261222.1) UNRELEASED; urgency=medium
 
+  [ Stefan Lippers-Hollmann ]
   * NOT RELEASED YET
 
- -- Stefan Lippers-Hollmann <s.l-h@gmx.de>  Mon, 21 Dec 2026 15:36:24 +0100
+  [ Kel Modderman ]
+  * The Ψαμάθη sun, the moon at dusk, rises during boot: GRUB shows only
+    its glow, Plymouth its top, the login and lock screens half of it,
+    and the Plasma splash and desktop show it as the wallpaper has it.
+    Plymouth and the Plasma splash also get the wallpaper's sky.
+
+ -- Kel Modderman <kelvmod@gmail.com>  Tue, 22 Dec 2026 06:04:12 +1000
 
 aptosid-art-legacy (20261221.1) unstable; urgency=medium
 

@@ -9,12 +9,14 @@ dir:
 
 # dawn from here, dusk from dusk/; the entry, bullet and throbber are shared
 images: dir
+	$(INKSCAPE) --export-filename=$(THEME)/background.png background.svg
 	$(INKSCAPE) --export-filename=$(THEME)/header-image.png header.svg
 	$(INKSCAPE) --export-filename=$(THEME)/lock.png lock.svg
 	$(INKSCAPE) --export-filename=$(THEME)/entry.png entry.svg
 	$(INKSCAPE) --export-filename=$(THEME)/bullet.png bullet.svg
 	$(INKSCAPE) --export-filename=$(THEME)/corner-image.png corner.svg
 	$(INKSCAPE) --export-filename=$(THEME)/watermark.png watermark.svg
+	$(INKSCAPE) --export-filename=$(DUSK_THEME)/background.png dusk/background.svg
 	$(INKSCAPE) --export-filename=$(DUSK_THEME)/header-image.png dusk/header.svg
 	$(INKSCAPE) --export-filename=$(DUSK_THEME)/lock.png dusk/lock.svg
 	$(INKSCAPE) --export-filename=$(DUSK_THEME)/entry.png entry.svg

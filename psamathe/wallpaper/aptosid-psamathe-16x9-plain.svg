@@ -15,8 +15,8 @@
 </defs>
 <rect width="1920" height="1080" fill="url(#sky)"/>
 <g transform="translate(0 0)">
-<ellipse cx="1380" cy="795" rx="600" ry="200" fill="url(#halo)"/>
-<ellipse cx="1380" cy="808" rx="150" ry="92" fill="url(#disc)"/>
+<ellipse cx="1380" cy="833" rx="600" ry="200" fill="url(#halo)"/>
+<ellipse cx="1380" cy="846" rx="150" ry="92" fill="url(#disc)"/>
 <g transform="scale(1.0000 1)">
 <path d="M0 770 C 320 700, 560 700, 860 750 S 1460 820, 1920 740 L1920 1080 L0 1080Z" fill="#8f3f3e"/>
 <path d="M0 850 C 280 790, 620 780, 940 835 S 1540 900, 1920 830 L1920 1080 L0 1080Z" fill="#a9503f"/>
