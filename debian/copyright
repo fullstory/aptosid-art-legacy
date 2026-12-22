@@ -135,6 +135,16 @@ Files: nemesis/splash-kde/svg-anim.pl
 Copyright: 2009-2010, Naill Walsh <niallwalsh@users.berlios.de>
 License: GPL-2.0+
 
+Files: nemesis/plasma/*
+Copyright: 2007-2010, Bernard Gray <bernard.gray@gmail.com>
+           2024-2026, Kel Modderman <kelvmod@gmail.com>
+License: GPL-2.0+
+
+Files: nemesis/plasma/Splash.qml
+Copyright: 2014, Marco Martin <mart@kde.org>
+           2026, Kel Modderman <kelvmod@gmail.com>
+License: GPL-2.0+
+
 Files: nyx/*
 Copyright: 2007-2009, Bernard Gray <bernard.gray@gmail.com>
            2008, Daniel Prien <d-s-p@d-s-p.de>

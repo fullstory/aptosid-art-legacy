@@ -73,7 +73,9 @@ for i in $RELEASES; do
 	done
 
 	# write sublevel release Makefiles
-	sed	-e "s/\@ALL_CODENAME_SAFE\@/${ALL_THEMES}/g" \
+	THEMES="${ALL_THEMES}"
+	[ -d "$(echo ${i} | cut -d\: -f1)/plasma" ] && THEMES="${THEMES} plasma"
+	sed	-e "s/\@ALL_CODENAME_SAFE\@/${THEMES}/g" \
 			./debian/templates/Makefile.in \
 				>"$(echo ${i} | cut -d\: -f1)/Makefile"
 
@@ -128,6 +130,13 @@ for i in $RELEASES; do
 	sed s/\@CODENAME_SAFE\@/$(echo ${i} | cut -d\: -f1)/g \
 		./debian/templates/aptosid-art-wallpaper-CODENAME_SAFE.links.in \
 			>./debian/aptosid-art-wallpaper-$(echo ${i} | cut -d\: -f1).links
+
+	# add what releases with a Plasma 6 theme have on top
+	[ -d "$(echo ${i} | cut -d\: -f1)/plasma" ] || continue
+	for j in ./debian/templates/plasma/aptosid-art-*-CODENAME_SAFE.*.in; do
+		sed s/\@CODENAME_SAFE\@/$(echo ${i} | cut -d\: -f1)/g ${j} \
+			>>"./debian/$(basename ${j} .in | sed s/CODENAME_SAFE/$(echo ${i} | cut -d\: -f1)/)"
+	done
 done
 
 for i in $STANDALONE; do

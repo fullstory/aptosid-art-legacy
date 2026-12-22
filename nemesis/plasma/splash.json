@@ -1,0 +1,20 @@
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "bernard.gray@gmail.com",
+                "Name": "Bernard Gray"
+            },
+            {
+                "Email": "kelvmod@gmail.com",
+                "Name": "Kel Modderman"
+            }
+        ],
+        "Description": "aptosid Νέμεσις splash screen",
+        "Id": "aptosid-nemesis",
+        "License": "GPL-2.0+",
+        "Name": "aptosid Νέμεσις",
+        "Website": "https://github.com/fullstory/aptosid-art-legacy"
+    },
+    "X-Plasma-APIVersion": "2"
+}

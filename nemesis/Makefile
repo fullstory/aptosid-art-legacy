@@ -1,4 +1,4 @@
-DIRS = dm-sddm splash-kde splash-xfce wallpaper theme-grub
+DIRS = dm-sddm splash-kde splash-xfce wallpaper theme-grub plasma
 BUILDDIRS = $(DIRS:%=build-%)
 #INSTALLDIRS = $(DIRS:%=install-%)
 CLEANDIRS = $(DIRS:%=clean-%)
