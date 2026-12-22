@@ -16,8 +16,12 @@ render = mkdir -p $(1)/contents/images && \
 		--export-filename=$(1)/contents/images/$(3).png $(THEME)-$(call ratio,$(3))$(2).svg
 
 # dawn is aptosid-psamathe, dusk its own package beside it; the plain ones,
-# without Fred, are for the login and lock screens
+# without Fred, are for the login and lock screens; daynight is dawn under a
+# light Plasma style and dusk under a dark one, its images are package links
 all: $(SIZES) $(DARK) $(PLAIN)
+	mkdir -p $(THEME)-daynight
+	sed -e 's/"$(THEME)"/"$(THEME)-daynight"/' -e 's/"aptosid Ψαμάθη"/"aptosid Ψαμάθη (day and night)"/' \
+		metadata.json > $(THEME)-daynight/metadata.json
 	cp metadata.json $(THEME)/
 	sed -e 's/"$(THEME)"/"$(DUSK_THEME)"/' -e 's/"aptosid Ψαμάθη"/"aptosid Ψαμάθη (dusk)"/' \
 		metadata.json > $(DUSK_THEME)/metadata.json
@@ -39,6 +43,6 @@ $(SIZES:%=dark-plain-%):
 	$(call render,$(DUSK_THEME)-plain,-dark-plain,$(@:dark-plain-%=%))
 
 clean:
-	$(RM) -r $(THEME)/ $(DUSK_THEME)/ $(THEME)-plain/ $(DUSK_THEME)-plain/
+	$(RM) -r $(THEME)/ $(DUSK_THEME)/ $(THEME)-daynight/ $(THEME)-plain/ $(DUSK_THEME)-plain/
 
 .PHONY: all clean $(SIZES) $(DARK) $(PLAIN)

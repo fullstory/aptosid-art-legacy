@@ -79,6 +79,8 @@ Description: aptosid wallpaper for the @VERSION@ release
  Wallpapers for: aptosid @VERSION@ (@CODENAME@)
  .
  Dawn is aptosid-@CODENAME_SAFE@, dusk is aptosid-@CODENAME_SAFE@-dusk.
+ aptosid-@CODENAME_SAFE@-daynight is dawn in a light Plasma style and dusk in a
+ dark one.
  .
  This package does not override existing theme configurations and needs to be
  selected manually.

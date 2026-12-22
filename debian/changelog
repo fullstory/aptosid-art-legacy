@@ -13,6 +13,10 @@ aptosid-art-legacy (20261222.1) UNRELEASED; urgency=medium
     the big Fred.
   * The Plasma splash's sun also rises on a screen that misses the
     splash's second stage.
+  * Plasma's Global Theme list no longer shows the splash screens, which
+    applied Breeze when chosen there.
+  * New wallpaper aptosid-psamathe-daynight: dawn with a light Plasma
+    style, dusk with a dark one.
 
  -- Kel Modderman <kelvmod@gmail.com>  Tue, 22 Dec 2026 06:04:12 +1000
 

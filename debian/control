@@ -919,6 +919,8 @@ Description: aptosid wallpaper for the 2027-01 release
  Wallpapers for: aptosid 2027-01 (Ψαμάθη)
  .
  Dawn is aptosid-psamathe, dusk is aptosid-psamathe-dusk.
+ aptosid-psamathe-daynight is dawn in a light Plasma style and dusk in a
+ dark one.
  .
  This package does not override existing theme configurations and needs to be
  selected manually.
