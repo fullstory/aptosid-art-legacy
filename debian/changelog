@@ -17,6 +17,8 @@ aptosid-art-legacy (20261222.1) UNRELEASED; urgency=medium
     applied Breeze when chosen there.
   * New wallpaper aptosid-psamathe-daynight: dawn with a light Plasma
     style, dusk with a dark one.
+  * aptosid-psamathe-dusk-wide.png: rEFInd can show the dusk wallpaper
+    too.
 
  -- Kel Modderman <kelvmod@gmail.com>  Tue, 22 Dec 2026 06:04:12 +1000
 
