@@ -233,4 +233,32 @@
 <circle cx="1897" cy="180" r="0.8" fill="#f4efff" opacity="0.43"/>
 <circle cx="808" cy="672" r="1.3" fill="#f4efff" opacity="0.40"/>
 <circle cx="255" cy="313" r="1" fill="#f4efff" opacity="0.75"/>
-</svg>
+<g transform="translate(0 0)">
+<ellipse cx="1380" cy="862" rx="420" ry="260" fill="url(#halo)"/>
+<circle cx="1380" cy="844" r="64" fill="url(#disc)"/>
+<g transform="scale(1.0000 1)">
+<path d="M0 770 C 320 700, 560 700, 860 750 S 1460 820, 1920 740 L1920 1080 L0 1080Z" fill="#1a1230"/>
+<path d="M0 770 C 320 700, 560 700, 860 750 S 1460 820, 1920 740" fill="none" stroke="#f6e2b8" stroke-opacity="0.12" stroke-width="2" vector-effect="non-scaling-stroke"/>
+<path d="M0 850 C 280 790, 620 780, 940 835 S 1540 900, 1920 830 L1920 1080 L0 1080Z" fill="#22173a"/>
+<path d="M0 850 C 280 790, 620 780, 940 835 S 1540 900, 1920 830" fill="none" stroke="#f6e2b8" stroke-opacity="0.12" stroke-width="2" vector-effect="non-scaling-stroke"/>
+<path d="M0 930 C 360 860, 760 850, 1120 900 S 1700 930, 1920 880 L1920 1080 L0 1080Z" fill="#2b1d45"/>
+<path d="M0 930 C 360 860, 760 850, 1120 900 S 1700 930, 1920 880" fill="none" stroke="#f6e2b8" stroke-opacity="0.12" stroke-width="2" vector-effect="non-scaling-stroke"/>
+<path d="M0 950 C 220 928, 470 920, 657 946 C 500 990, 250 1040, 0 1040 Z" fill="url(#sea)"/>
+<g clip-path="url(#seaclip)" stroke="#f6e2b8" stroke-linecap="round">
+<line x1="60" y1="958" x2="150" y2="958" stroke-width="2" stroke-opacity="0.5"/>
+<line x1="220" y1="950" x2="280" y2="950" stroke-width="2" stroke-opacity="0.35"/>
+<line x1="380" y1="944" x2="490" y2="944" stroke-width="2" stroke-opacity="0.55"/>
+<line x1="150" y1="972" x2="220" y2="972" stroke-width="2" stroke-opacity="0.3"/>
+<line x1="470" y1="940" x2="520" y2="940" stroke-width="2" stroke-opacity="0.4"/>
+</g>
+<path d="M0 1010 C 420 940, 900 925, 1300 965 S 1760 985, 1920 950 L1920 1080 L0 1080Z" fill="url(#front)"/>
+<g clip-path="url(#foamclip)"><g clip-path="url(#frontclip)">
+<path d="M-80 1023 L0 1010 C 420 940, 900 925, 1300 965" transform="translate(0 12)" fill="none" stroke="url(#wetfade)" stroke-width="28" stroke-opacity="0.35"/>
+<path d="M-80 1023 L0 1010 C 420 940, 900 925, 1300 965" transform="translate(0 8)" fill="none" stroke="url(#wetfade)" stroke-width="18"/>
+</g></g>
+<path d="M0 1010 C 420 940, 900 925, 1300 965" fill="none" stroke="url(#foamfade)" stroke-width="3" clip-path="url(#foamclip)"/>
+<path d="M0 1010 C 420 940, 900 925, 1300 965 S 1760 985, 1920 950" fill="none" stroke="#f6e2b8" stroke-opacity="0.12" stroke-width="2" vector-effect="non-scaling-stroke"/>
+</g>
+<text x="1830" y="978" font-family="Noto Sans, sans-serif" font-size="34" fill="#f3d9a6" opacity="0.75" text-anchor="end">aptosid</text>
+<text x="1830" y="1010" font-family="Noto Sans, sans-serif" font-size="21" fill="#f2b766" opacity="0.85" text-anchor="end">Ψαμάθη</text>
+</g></svg>

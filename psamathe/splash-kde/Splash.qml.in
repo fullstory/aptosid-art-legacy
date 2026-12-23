@@ -7,17 +7,19 @@
 import QtQuick
 import org.kde.kirigami as Kirigami
 
-Image {
+Item {
     id: root
-    source: "images/background.png"
 
     property int stage
-    readonly property real s: height / 1080
+    // scaled and cropped as Plasma does the wallpaper of the nearest shape
+    readonly property real ratio: width / height
+    readonly property size art: Qt.size(ratio > 2.07 ? 2560 : 1920, ratio < 1.69 ? 1200 : 1080)
+    readonly property real s: Math.max(width / art.width, height / art.height)
+    readonly property real below: (art.height * s - height) / 2
+    // the 21:9 wallpaper has wider dunes, not a wider sun
+    readonly property real wide: art.width / 1920
 
     onStageChanged: {
-        if (stage >= 2) {
-            sunrise.running = true;
-        }
         if (stage == 2) {
             introAnimation.running = true;
         } else if (stage == 5) {
@@ -28,12 +30,20 @@ Image {
         }
     }
 
+    Image {
+        anchors.centerIn: parent
+        width: root.art.width * root.s
+        height: root.art.height * root.s
+        source: "images/background-" + root.art.width + "x" + root.art.height + ".png"
+    }
+
     // from the login screen's height to the desktop's
     Image {
         id: sun
         property real rise: @RISE@
         anchors.horizontalCenter: parent.horizontalCenter
-        y: parent.height - height + rise * root.s
+        anchors.horizontalCenterOffset: 420 * (root.wide - 1) * root.s
+        y: parent.height + root.below - height + rise * root.s
         width: 3840 * root.s
         height: 600 * root.s
         source: "images/sun.png"
@@ -41,10 +51,21 @@ Image {
 
     Image {
         anchors.bottom: parent.bottom
+        anchors.bottomMargin: -root.below
         anchors.horizontalCenter: parent.horizontalCenter
-        width: 3840 * root.s
+        width: 3840 * root.wide * root.s
         height: 600 * root.s
         source: "images/watermark.png"
+    }
+
+    Image {
+        width: 240 * root.s
+        height: 84 * root.s
+        anchors.right: parent.right
+        anchors.bottom: parent.bottom
+        anchors.rightMargin: 20 * root.s - (root.art.width * root.s - root.width) / 2
+        anchors.bottomMargin: 58 * root.s - root.below
+        source: "images/aptosid.png"
     }
 
     Item {
@@ -67,14 +88,15 @@ Image {
                 running: Kirigami.Units.longDuration > 1
             }
         }
+    }
 
-        Image {
-            width: 240 * root.s
-            height: 84 * root.s
-            anchors.right: parent.right
-            anchors.bottom: parent.bottom
-            anchors.margins: 20 * root.s
-            source: "images/aptosid.png"
+    // rise from the first frame drawn: a fast login leaves little time
+    Connections {
+        id: firstFrame
+        target: root.Window.window
+        function onFrameSwapped() {
+            firstFrame.enabled = false;
+            sunrise.running = true;
         }
     }
 
@@ -83,7 +105,7 @@ Image {
         target: sun
         property: "rise"
         to: 0
-        duration: Kirigami.Units.longDuration > 1 ? 1500 : 0
+        duration: Kirigami.Units.longDuration > 1 ? 1000 : 0
         easing.type: Easing.OutCubic
     }
 

@@ -1,8 +1,16 @@
-aptosid-art-legacy (20261222.2) UNRELEASED; urgency=medium
+aptosid-art-legacy (20261224.1) UNRELEASED; urgency=medium
 
+  [ Stefan Lippers-Hollmann ]
   * NOT RELEASED YET
 
- -- Stefan Lippers-Hollmann <s.l-h@gmx.de>  Tue, 22 Dec 2026 07:36:57 +0100
+  [ Kel Modderman ]
+  * Ψαμάθη: the picture stays in place from GRUB to the Plasma desktop
+    on 16:9 and 16:10 screens, only Plymouth's is a little taller on
+    16:10.
+  * Ψαμάθη: the glow around the sun and the moon is narrower on the 21:9
+    wallpapers, like the others.
+
+ -- Kel Modderman <kelvmod@gmail.com>  Thu, 24 Dec 2026 09:49:29 +1000
 
 aptosid-art-legacy (20261222.1) unstable; urgency=medium
 

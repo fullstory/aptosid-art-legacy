@@ -16,9 +16,10 @@ all: background fonts menu select progress scrollbar icons theme dusk
 dir:
 	mkdir -p $(THEME)
 
-# the wallpaper before sunrise: the sun's glow is over the dunes, the sun not yet
+# the wallpaper before sunrise: the sun's glow is over the dunes, the sun not yet;
+# 16:10, as GRUB fills the screen with it and crops the rest
 background: dir
-	$(INKSCAPE) --export-width=1920 --export-height=1080 --export-filename=$(THEME)/background.png \
+	$(INKSCAPE) --export-width=1920 --export-height=1200 --export-filename=$(THEME)/background.png \
 		background.svg
 
 fonts: dir
@@ -101,7 +102,7 @@ theme: dir
 dusk: background fonts menu select progress scrollbar icons theme
 	$(RM) -r $(DUSK_THEME)
 	cp -r $(THEME) $(DUSK_THEME)
-	$(INKSCAPE) --export-width=1920 --export-height=1080 --export-filename=$(DUSK_THEME)/background.png \
+	$(INKSCAPE) --export-width=1920 --export-height=1200 --export-filename=$(DUSK_THEME)/background.png \
 		background-dusk.svg
 
 clean:

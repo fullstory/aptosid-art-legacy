@@ -9,20 +9,16 @@ dir:
 
 # dawn from here, dusk from dusk/; the entry, bullet and throbber are shared
 images: dir
-	$(INKSCAPE) --export-filename=$(THEME)/background.png background.svg
+	$(INKSCAPE) --export-width=2560 --export-height=1440 --export-filename=$(THEME)/background.png background.svg
 	$(INKSCAPE) --export-filename=$(THEME)/header-image.png header.svg
 	$(INKSCAPE) --export-filename=$(THEME)/lock.png lock.svg
 	$(INKSCAPE) --export-filename=$(THEME)/entry.png entry.svg
 	$(INKSCAPE) --export-filename=$(THEME)/bullet.png bullet.svg
-	$(INKSCAPE) --export-filename=$(THEME)/corner-image.png corner.svg
-	$(INKSCAPE) --export-filename=$(THEME)/watermark.png watermark.svg
-	$(INKSCAPE) --export-filename=$(DUSK_THEME)/background.png dusk/background.svg
+	$(INKSCAPE) --export-width=2560 --export-height=1440 --export-filename=$(DUSK_THEME)/background.png dusk/background.svg
 	$(INKSCAPE) --export-filename=$(DUSK_THEME)/header-image.png dusk/header.svg
 	$(INKSCAPE) --export-filename=$(DUSK_THEME)/lock.png dusk/lock.svg
 	$(INKSCAPE) --export-filename=$(DUSK_THEME)/entry.png entry.svg
 	$(INKSCAPE) --export-filename=$(DUSK_THEME)/bullet.png bullet.svg
-	$(INKSCAPE) --export-filename=$(DUSK_THEME)/corner-image.png dusk/corner.svg
-	$(INKSCAPE) --export-filename=$(DUSK_THEME)/watermark.png dusk/watermark.svg
 
 # two-step loops the throbber over 2 s; it needs an animation- frame to keep it
 throbber: dir

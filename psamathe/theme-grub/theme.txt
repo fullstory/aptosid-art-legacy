@@ -1,7 +1,7 @@
 title-text: ""
 desktop-image: "background.png"
 desktop-image-scale-method: "crop"
-desktop-image-h-align: "right"
+desktop-image-h-align: "center"
 desktop-image-v-align: "bottom"
 desktop-color: "#1a1230"
 message-font: "Noto Sans Regular 18"

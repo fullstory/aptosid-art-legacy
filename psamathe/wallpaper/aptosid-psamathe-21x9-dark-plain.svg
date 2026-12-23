@@ -307,7 +307,7 @@
 <circle cx="676" cy="8" r="1.8" fill="#f4efff" opacity="0.84"/>
 <circle cx="1522" cy="393" r="1.8" fill="#f4efff" opacity="0.86"/>
 <g transform="translate(0 0)">
-<ellipse cx="1840" cy="815" rx="560" ry="260" fill="url(#halo)"/>
+<ellipse cx="1840" cy="815" rx="420" ry="260" fill="url(#halo)"/>
 <circle cx="1840" cy="797" r="64" fill="url(#disc)"/>
 <g transform="scale(1.3333 1)">
 <path d="M0 770 C 320 700, 560 700, 860 750 S 1460 820, 1920 740 L1920 1080 L0 1080Z" fill="#1a1230"/>
