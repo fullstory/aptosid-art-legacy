@@ -1,9 +1,5 @@
-aptosid-art-legacy (20261224.1) UNRELEASED; urgency=medium
+aptosid-art-legacy (20261224.1) unstable; urgency=medium
 
-  [ Stefan Lippers-Hollmann ]
-  * NOT RELEASED YET
-
-  [ Kel Modderman ]
   * Ψαμάθη: the picture stays in place from GRUB to the Plasma desktop
     on 16:9 and 16:10 screens, only Plymouth's is a little taller on
     16:10.
