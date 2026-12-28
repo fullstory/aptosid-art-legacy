@@ -259,6 +259,6 @@
 <path d="M0 1010 C 420 940, 900 925, 1300 965" fill="none" stroke="url(#foamfade)" stroke-width="3" clip-path="url(#foamclip)"/>
 <path d="M0 1010 C 420 940, 900 925, 1300 965 S 1760 985, 1920 950" fill="none" stroke="#f6e2b8" stroke-opacity="0.12" stroke-width="2" vector-effect="non-scaling-stroke"/>
 </g>
-<text x="1830" y="978" font-family="Noto Sans, sans-serif" font-size="34" fill="#f3d9a6" opacity="0.75" text-anchor="end">aptosid</text>
-<text x="1830" y="1010" font-family="Noto Sans, sans-serif" font-size="21" fill="#f2b766" opacity="0.85" text-anchor="end">Ψαμάθη</text>
+<text x="1830" y="939" font-family="Noto Sans, sans-serif" font-size="34" fill="#f3d9a6" opacity="0.75" text-anchor="end">aptosid</text>
+<text x="1830" y="960" font-family="Noto Sans, sans-serif" font-size="21" fill="#f2b766" opacity="0.85" text-anchor="end">Ψαμάθη</text>
 </g></svg>

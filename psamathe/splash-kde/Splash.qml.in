@@ -64,7 +64,7 @@ Item {
         anchors.right: parent.right
         anchors.bottom: parent.bottom
         anchors.rightMargin: 20 * root.s - (root.art.width * root.s - root.width) / 2
-        anchors.bottomMargin: 58 * root.s - root.below
+        anchors.bottomMargin: 97 * root.s - root.below
         source: "images/aptosid.png"
     }
 
