@@ -1,9 +1,5 @@
-aptosid-art-legacy (20261228.1) UNRELEASED; urgency=medium
+aptosid-art-legacy (20261228.1) unstable; urgency=medium
 
-  [ Stefan Lippers-Hollmann ]
-  * NOT RELEASED YET
-
-  [ Kel Modderman ]
   * Ψαμάθη: the name beside Fred sits higher, clear of the panel on
     small screens.
 
